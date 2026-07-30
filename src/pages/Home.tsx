@@ -40,7 +40,7 @@ export default function Home() {
           initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0 }}
           onError={(e) => { (e.target as HTMLImageElement).style.opacity = '0' }}
-          style={{ height: isMobile ? '70px' : isTablet ? '90px' : '110px', objectFit: 'contain', mixBlendMode: 'multiply',
+          style={{ height: isMobile ? '70px' : isTablet ? '90px' : '110px', objectFit: 'contain',
             filter: 'drop-shadow(0 0 30px rgba(142,220,0,0.4))' }}
         />
         <motion.h1
